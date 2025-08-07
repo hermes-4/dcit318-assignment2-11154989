@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36401.2 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InhertanceAndOverriding", "InhertanceAndOverriding\InhertanceAndOverriding.csproj", "{F65FDD87-A566-4119-A7DA-A995F9E9197A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AbstractClassesAndMethods", "AbstractClassesAndMethods\AbstractClassesAndMethods.csproj", "{09CF6546-C89B-4DFC-9016-4DF9956BEF51}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{F65FDD87-A566-4119-A7DA-A995F9E9197A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F65FDD87-A566-4119-A7DA-A995F9E9197A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F65FDD87-A566-4119-A7DA-A995F9E9197A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09CF6546-C89B-4DFC-9016-4DF9956BEF51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09CF6546-C89B-4DFC-9016-4DF9956BEF51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09CF6546-C89B-4DFC-9016-4DF9956BEF51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09CF6546-C89B-4DFC-9016-4DF9956BEF51}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
